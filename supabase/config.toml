@@ -1,0 +1,5 @@
+project_id = "my-food"
+
+# The function checks the signed-in user itself, which works with every Supabase key type.
+[functions.analyze-meal]
+verify_jwt = false

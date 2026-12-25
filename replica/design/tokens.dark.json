@@ -1,0 +1,17 @@
+{
+  "_about": "Dark theme. Same roles as tokens.json.",
+  "color": {
+    "bg": "#0e1512", "surface": "#18211d", "sunken": "#26322c", "border": "#2f3c36", "border-input": "#7f9087",
+    "text": "#eef3ef", "text-muted": "#a9b8b0",
+    "accent": "#6fd0b8", "on-accent": "#06231c", "highlight": "#f2b632", "on-highlight": "#2a1e00",
+    "danger": "#ff9c91", "on-danger": "#3a0602", "success": "#7fd6a3", "warning": "#f0bd6a",
+    "protein": "#ef8f78", "carbs": "#dcae45", "fat": "#9dabf5"
+  },
+  "pairs": [
+    ["text", "bg"], ["text", "surface"], ["text", "sunken"], ["text-muted", "bg"], ["text-muted", "surface"], ["text-muted", "sunken"],
+    ["on-accent", "accent"], ["accent", "bg"], ["accent", "surface"], ["accent", "sunken"], ["on-highlight", "highlight"],
+    ["on-danger", "danger"], ["danger", "bg"], ["danger", "surface"], ["success", "surface"], ["warning", "surface"], ["warning", "bg"],
+    ["border-input", "surface", "ui"], ["border-input", "bg", "ui"],
+    ["protein", "sunken", "ui"], ["carbs", "sunken", "ui"], ["fat", "sunken", "ui"]
+  ]
+}

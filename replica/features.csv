@@ -1,0 +1,50 @@
+feature,area,priority,original,clone,notes
+Goal quiz (sex age height weight activity goal pace),onboarding,must,yes,no,both apps; aim for 12 steps or fewer (MenuFit has 34)
+Imperial and metric units,onboarding,must,yes,no,Cal AI
+Diet preferences dislikes and allergies,onboarding,must,yes,no,MenuFit
+Calculated daily calorie and macro plan,onboarding,must,yes,no,both apps
+Edit any calorie or macro target,profile,must,yes,yes,Cal AI; MenuFit reviewers complain targets cannot be customised
+Sign up with Apple or email,account,must,yes,partial,exact sign-in methods not confirmed
+Delete account and data in app,account,must,yes,no,App Store requirement; not confirmed in the originals
+Daily dashboard with calorie and macro rings,tracking,must,yes,yes,Cal AI
+Week strip to view other days,tracking,must,yes,no,Cal AI
+Photo meal scan with calorie and macro estimate,logging,must,yes,yes,Cal AI; subscription feature there
+Review and correct a scan before saving,logging,must,yes,yes,Cal AI Fix Results
+Edit ingredients and servings of a logged meal,logging,must,yes,yes,Cal AI
+Barcode scan,logging,must,yes,no,Cal AI
+Text food search and manual entry,logging,must,yes,no,Cal AI
+Nearby restaurants from location,restaurants,must,yes,no,MenuFit; needs a places API
+Search restaurants by name,restaurants,must,yes,no,MenuFit
+Ranked meal picks for my goal at a restaurant,restaurants,must,yes,no,MenuFit core feature
+Meal detail with macros and how to order steps,restaurants,must,yes,no,MenuFit
+Mark nutrition as official or estimated,restaurants,must,no,no,ours; answers the top accuracy complaint
+Picks use the calories and macros left today,restaurants,must,no,no,ours; the reason to merge the two apps
+Log a restaurant pick in one tap,restaurants,must,no,no,ours; third-party review notes MenuFit lacks it
+Subscription with free trial and restore purchases,payments,must,yes,no,both apps; demo store with no real money
+Paywall shows the billed amount most prominently,payments,must,no,no,ours; Apple pulled Cal AI in April 2026 over this
+Calorie floor and medical and allergy disclaimers,safety,must,no,partial,ours; originals show disclaimers only
+Consent before photos go to a third-party AI,safety,must,no,yes,ours; not confirmed in the originals
+Healthify swaps for an order,restaurants,should,yes,no,MenuFit; reviewer saw calories go up so check the result
+Filter picks by breakfast lunch dinner food or drinks,restaurants,should,no,no,ours; requested in a MenuFit review
+Meal finder by calories and protein,restaurants,should,yes,no,MenuFit 1.0.60
+Favourite restaurants,restaurants,should,yes,no,MenuFit
+Scan a printed menu with the camera,restaurants,should,no,no,ours; covers restaurants with no data
+Nutrition label scan,logging,should,yes,no,Cal AI
+Saved meals and custom recipes,logging,should,yes,no,Cal AI
+Describe a meal in text,logging,should,yes,no,Cal AI
+Water logging,tracking,should,yes,no,Cal AI
+Exercise logging,tracking,should,yes,no,Cal AI
+Weight log and progress chart,progress,should,yes,no,Cal AI
+Apple Health sync (steps weight energy),integrations,should,yes,no,Cal AI
+Logging streak,progress,should,yes,no,Cal AI
+Meal reminders,notifications,should,yes,no,Cal AI asks for notification permission
+AI chat about a menu,restaurants,could,yes,no,MenuFit
+Daily score 0 to 100,progress,could,yes,no,Cal AI
+Groups,social,could,yes,no,Cal AI has a Groups tab; adds moderation duties
+Referral codes,growth,could,yes,no,Cal AI
+Home screen widget,integrations,could,no,no,ours; not confirmed in the originals
+Apple Watch app,integrations,could,yes,no,Cal AI; needs separate native work
+Deals freebies and BOGOs,deals,could,yes,no,MenuFit; personal version finds public offers by web search with a link
+22 million restaurant menu database,restaurants,could,yes,skip,their data; replaced by web lookup plus labelled estimates
+Restaurant logos and food photography,restaurants,could,yes,skip,trademarks and licensed images
+Influencer testimonials and user counts,marketing,could,yes,skip,their endorsements; never invent our own

@@ -1,0 +1,3 @@
+{ "version": "0.0.1", "configurations": [
+  { "name": "my-food-web", "runtimeExecutable": "npm", "runtimeArgs": ["--prefix", "app", "run", "web", "--", "--port", "8099"], "port": 8099 }
+] }

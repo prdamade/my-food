@@ -1,0 +1,27 @@
+# Pipeline: MenuFit + Cal AI merged (iPhone)
+
+| # | stage | status | date | notes |
+| --- | --- | --- | --- | --- |
+| 1 | recon | done | 2026-12-24 | public sources only; both terms restrict competitive use |
+| 2 | architect | done | 2026-12-24 | 24 tables, 14 functions; schema tested on in-memory Postgres |
+| 3 | design | in progress | 2026-12-24 | tokens done, light and dark, 0 AA failures; components for M1 only |
+| 4 | build | in progress | 2026-12-24 | M1 screens built, checked in a browser, not yet on an iPhone |
+| 5 | backend | in progress | 2026-12-24 | analyze-meal written, tested with fake AI replies, not deployed |
+| 6 | test | waiting | | |
+| 7 | diff | waiting | | |
+| 8 | entrepreneur | waiting | | |
+| 8b | fixes | waiting | | |
+| 9 | brand | waiting | | |
+| 10 | launch | waiting | | |
+| 11 | deploy | waiting | | |
+
+## Open questions for the user
+
+- Which GitHub account should hold the private repository that builds the .ipa?
+
+## Decisions
+
+- 2026-12-24: scope is all 45 buildable features. The 4 skip rows stay out.
+- 2026-12-24: for the owner only, and they want everything. Deals moved from skip to could, so 46 features. Payments use a demo store.
+- 2026-12-24: the owner wants an .ipa. It is built unsigned on GitHub's Mac runner and signed at install, so the $99 is optional.
+- 2026-12-24: M1 (one full working slice) goes onto the iPhone before the other screens are built.

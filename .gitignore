@@ -1,0 +1,8 @@
+node_modules/
+.expo/
+dist/
+.env*
+.DS_Store
+# Reference screenshots of other companies' apps. Never publish them.
+replica/screens/
+supabase/.temp/

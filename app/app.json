@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "My Food",
+    "slug": "my-food",
+    "scheme": "myfood",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "app.myfood.personal",
+      "buildNumber": "1",
+      "supportsTablet": false,
+      "infoPlist": { "ITSAppUsesNonExemptEncryption": false }
+    },
+    "web": { "bundler": "metro", "output": "single", "favicon": "./assets/favicon.png" },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-font",
+      "expo-image",
+      ["expo-camera", {
+        "cameraPermission": "My Food uses the camera to photograph your meals.",
+        "microphonePermission": false,
+        "recordAudioAndroid": false
+      }],
+      ["expo-image-picker", {
+        "photosPermission": "My Food lets you pick a meal photo from your library.",
+        "cameraPermission": "My Food uses the camera to photograph your meals.",
+        "microphonePermission": false
+      }]
+    ]
+  }
+}
