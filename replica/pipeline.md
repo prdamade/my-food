@@ -6,7 +6,7 @@
 | 2 | architect | done | 2026-12-24 | 24 tables, 14 functions; schema tested on in-memory Postgres |
 | 3 | design | in progress | 2026-12-24 | tokens done, light and dark, 0 AA failures; components for M1 only |
 | 4 | build | in progress | 2026-12-24 | M1 screens built; first .ipa built on GitHub (run 51715036916); not yet on an iPhone |
-| 5 | backend | in progress | 2026-12-24 | analyze-meal written, tested with fake AI replies, not deployed |
+| 5 | backend | in progress | 2026-12-24 | database and analyze-meal live on Supabase; not yet run with a real Claude key |
 | 6 | test | waiting | | |
 | 7 | diff | waiting | | |
 | 8 | entrepreneur | waiting | | |
@@ -17,7 +17,7 @@
 
 ## Open questions for the user
 
-- Has the owner created a Supabase project, so the database and scan function can be set up?
+- Has the owner added the Claude key to Supabase, connected the app, and scanned one real meal?
 
 ## Decisions
 

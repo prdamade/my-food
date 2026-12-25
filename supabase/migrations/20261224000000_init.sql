@@ -485,6 +485,10 @@ revoke execute on function public.is_group_member(uuid), public.create_group(tex
 grant execute on function public.is_group_member(uuid), public.create_group(text, text),
   public.join_group(text, text) to authenticated;
 
+-- Stated outright, because some projects do not give the server role access to new tables.
+grant usage on schema public to authenticated, service_role;
+grant select, insert, update, delete on all tables in schema public to service_role;
+
 -- Meal photos: private bucket, one folder per person.
 insert into storage.buckets (id, name, public, file_size_limit, allowed_mime_types)
 values ('photos', 'photos', false, 5242880, array['image/jpeg']);

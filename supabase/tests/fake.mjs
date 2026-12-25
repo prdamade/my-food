@@ -14,9 +14,8 @@ export async function start(schema, port) {
   create table storage.buckets(id text primary key,name text,public boolean,file_size_limit bigint,allowed_mime_types text[]);
   create table storage.objects(id uuid default gen_random_uuid(),bucket_id text,name text); alter table storage.objects enable row level security;
   create function storage.foldername(n text) returns text[] language sql immutable as $$ select (string_to_array(n,'/'))[1:array_length(string_to_array(n,'/'),1)-1] $$;
-  grant usage on schema auth,storage,public to authenticated,anon,service_role; grant all on storage.objects to authenticated,service_role;`)
+  grant usage on schema auth,storage to authenticated,anon,service_role; grant all on storage.objects to authenticated,service_role;`)
   await db.exec(fs.readFileSync(schema, 'utf8'))
-  await db.exec('grant all on all tables in schema public to service_role')
   const users = new Map(), files = new Map(); let lock = Promise.resolve()
   const run = (who, sql, args=[]) => (lock = lock.catch(()=>{}).then(async () => {
     await db.exec(who === 'service' ? `set role service_role; set app.uid=''` : who ? `set role authenticated; set app.uid='${who}'` : `set role anon; set app.uid=''`)
