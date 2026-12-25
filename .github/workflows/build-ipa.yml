@@ -40,14 +40,24 @@ jobs:
         run: cd ios && pod install
       - name: Build without signing
         run: |
-          set -o pipefail
           cd ios
           WORKSPACE=$(ls -d *.xcworkspace)
+          set +e
           xcodebuild -workspace "$WORKSPACE" -scheme "${WORKSPACE%.xcworkspace}" \
             -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' \
             -derivedDataPath build \
             CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
-            build | tee xcodebuild.log | grep -E "error:|warning: unable|BUILD" || { tail -80 xcodebuild.log; exit 1; }
+            build > xcodebuild.log 2>&1
+          STATUS=$?
+          tail -60 xcodebuild.log
+          if [ $STATUS -ne 0 ]; then
+            # Annotations can be read without opening the full log.
+            note() { sed "s#$GITHUB_WORKSPACE/##g" | cut -c1-600 | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}'; }
+            echo "::error title=Compile errors::$(grep -E '(^|[^a-z])error:' xcodebuild.log | awk '!seen[$0]++' | head -15 | note)"
+            echo "::error title=Failed commands::$(grep -A12 'The following build commands failed' xcodebuild.log | note)"
+            echo "::error title=End of log::$(tail -30 xcodebuild.log | note)"
+          fi
+          exit $STATUS
       - name: Package the IPA
         run: |
           APP=$(ls -d ios/build/Build/Products/Release-iphoneos/*.app)
